@@ -1,0 +1,180 @@
+/* พื้นฐานของหน้าเว็บ */
+body {
+    background-color: #f4f6f8; /* พื้นหลังสีเทาอ่อนสะอาดตา */
+    color: #495057; /* สีตัวอักษรหลัก */
+    font-family: 'Poppins', sans-serif; /* ใช้ฟอนต์ที่ทันสมัย */
+    line-height: 1.6;
+}
+
+/* Container */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* สไตล์ Card */
+.card {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+    padding: 25px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* สไตล์ฟอร์ม */
+.form-label {
+    color: #343a40;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.form-control, .btn {
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+}
+
+.form-control {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    color: #495057;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control:focus {
+    background-color: #fff;
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* สไตล์ปุ่มหลัก */
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #fff;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* สไตล์รายการการบ้าน */
+.homework-item {
+    background-color: #fff;
+    color: #212529; /* สีดำ */
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease-in-out;
+}
+
+.homework-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-color: #dee2e6;
+}
+
+.homework-item.completed {
+    background-color: #e9ecef; /* สีเทาอ่อน */
+    color: #6c757d;
+    text-decoration: line-through;
+}
+
+.homework-item .task-info {
+    flex-grow: 1;
+}
+
+/* สไตล์ปุ่มในรายการการบ้าน */
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+    color: #fff;
+    border-radius: 5px;
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: #fff;
+    border-radius: 5px;
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+/* สไตล์ Notification Popup */
+.notification-popup {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #fff;
+    color: #333;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    animation: fadeIn 0.5s;
+    min-width: 300px;
+    border: 1px solid #e9ecef;
+}
+
+.notification-title {
+    color: #007bff;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.notification-body {
+    margin-bottom: 10px;
+}
+
+.notification-close-btn {
+    background: none;
+    border: 1px solid #007bff;
+    color: #007bff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.notification-close-btn:hover {
+    background-color: #007bff;
+    color: #fff;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
